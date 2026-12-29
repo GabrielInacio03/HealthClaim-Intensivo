@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="HealthClaim.Api/HealthClaim.Api.csproj" />
+    <Project Path="HealthClaim.Application/HealthClaim.Application.csproj" />
+    <Project Path="HealthClaim.Domain/HealthClaim.Domain.csproj" />
+    <Project Path="HealthClaim.Gateway/HealthClaim.Gateway.csproj" />
+    <Project Path="HealthClaim.Infrastructure/HealthClaim.Infrastructure.csproj" />
+    <Project Path="HealthClaim.Worker/HealthClaim.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="HealthClaim.Tests/HealthClaim.Tests.csproj" />
+  </Folder>
+</Solution>

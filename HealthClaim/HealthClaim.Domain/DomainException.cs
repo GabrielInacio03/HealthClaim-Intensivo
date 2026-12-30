@@ -4,7 +4,7 @@ using System.Text;
 
 namespace HealthClaim.Domain
 {
-    internal class DomainException
+    public sealed class DomainException(string message) : Exception(message)
     {
     }
 }
